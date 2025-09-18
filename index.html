@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cursed Code — Haunted Glitch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="main">
+    <header>
+      <h1 id="title">Welcome to the Archive</h1>
+      <p id="subtitle">They say the old repo still answers...</p>
+    </header>
+
+    <section id="content">
+      <article class="card">
+        <h2>Read the log</h2>
+        <p id="logIntro">A quiet place. Everything appears normal. Click the lamp to begin.</p>
+        <button id="lampBtn" class="btn">🔦 Toggle Lamp</button>
+        <button id="mirrorBtn" class="btn">🪞 Open Mirror (camera)</button>
+      </article>
+
+      <article class="card">
+        <h2>Console</h2>
+        <p>Open the browser console for secret messages.</p>
+        <pre id="codeBlock" class="code">// System: idle</pre>
+      </article>
+    </section>
+
+    <footer>
+      <small>Built for Cursed Code — Press any key to test the curse.</small>
+    </footer>
+  </main>
+
+  <!-- Hidden canvas for visual effects -->
+  <canvas id="spookCanvas" aria-hidden="true"></canvas>
+
+  <script src="app.js"></script>
+</body>
+</html>
